@@ -1,0 +1,27 @@
+name: sft_alignment
+out_dir: outputs/nanolm/benchmarks
+batch_size: 2
+device: auto
+models:
+- name: SmolLM2-135M-r64-s1337
+  hf: HuggingFaceTB/SmolLM2-135M
+  peft: outputs/hw3/tuning/sft_r64_s1337/adapter
+  dtype: float32
+- name: SmolLM2-135M-r64-s42
+  hf: HuggingFaceTB/SmolLM2-135M
+  peft: outputs/hw3/tuning/sft_r64_s42/adapter
+  dtype: float32
+task_groups:
+  knowledge:
+    tasks:
+    - arc_easy
+    - arc_challenge
+    - hellaswag
+    - mmlu
+    num_fewshot: 0
+    limit: 300
+  math:
+    tasks:
+    - gsm8k
+    num_fewshot: 5
+    limit: 100

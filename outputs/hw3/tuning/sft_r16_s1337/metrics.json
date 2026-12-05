@@ -1,0 +1,19 @@
+{
+ "name": "sft_r16_s1337",
+ "seed": 1337,
+ "method": "sft",
+ "model": "HuggingFaceTB/SmolLM2-135M",
+ "params": 139399488,
+ "trainable_params": 4884480,
+ "device": "cuda (precision=bfloat16, compile=yes)",
+ "dtype": "bfloat16",
+ "before_val_response_nll": 1.7978955502494496,
+ "before_val_response_ppl": 6.03692967198671,
+ "after_val_response_nll": 1.6177377548609388,
+ "after_val_response_ppl": 5.041671908047281,
+ "steps": 125,
+ "train_time_sec": 171.5,
+ "peak_mem_mb": 595.2,
+ "n_train_examples": 2000,
+ "n_val_examples": 100
+}

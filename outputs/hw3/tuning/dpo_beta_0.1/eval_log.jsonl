@@ -1,0 +1,4 @@
+{"step": 25, "val_reward_acc": 0.62, "val_reward_margin": 0.46841306284070017, "val_policy_prefers_chosen": 0.61}
+{"step": 50, "val_reward_acc": 0.69, "val_reward_margin": 0.5010587459802628, "val_policy_prefers_chosen": 0.61}
+{"step": 75, "val_reward_acc": 0.69, "val_reward_margin": 0.6108031389117241, "val_policy_prefers_chosen": 0.62}
+{"step": 100, "val_reward_acc": 0.68, "val_reward_margin": 0.6229455024003983, "val_policy_prefers_chosen": 0.63}

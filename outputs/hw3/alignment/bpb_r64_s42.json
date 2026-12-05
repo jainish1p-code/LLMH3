@@ -1,0 +1,10 @@
+{
+  "rank": 64,
+  "seed": 42,
+  "val_bpb": 1.020338727654424,
+  "val_loss_per_token": 3.142381225960223,
+  "eval_docs": 200,
+  "eval_bytes": 570218,
+  "eval_tokens": 128337,
+  "bytes_per_token": 4.443130196280106
+}

@@ -1,0 +1,2 @@
+[crosscheck] HuggingFaceTB/SmolLM2-135M (fp32) ARC-Easy test (n=300): acc 0.5833  acc_norm 0.5533  (33s, our 60-line scorer)
+[crosscheck] token-normalized accuracy 0.5500 | 115/300 choices changed relative to character normalization

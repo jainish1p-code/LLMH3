@@ -1,0 +1,43 @@
+[
+  {
+    "model": "Qwen/Qwen3.5-2B",
+    "revision": null,
+    "parameters_by_component": {
+      "vision_encoder": 331416576,
+      "token_embedding": 508559360,
+      "linear_attention": 379112256,
+      "feedforward": 905969664,
+      "normalization_and_other": 100352,
+      "full_attention": 88083456
+    },
+    "parameters_total": 2213241664,
+    "full_attention_layers": 6,
+    "linear_attention_layers": 18,
+    "declared_context_tokens": 262144,
+    "bf16_kv_bytes_per_token": 12288,
+    "bf16_kv_bytes": {
+      "32768": 402653184,
+      "262144": 3221225472
+    },
+    "linear_state_elements": 5160960
+  },
+  {
+    "model": "Qwen/Qwen3-1.7B",
+    "revision": null,
+    "parameters_by_component": {
+      "token_embedding": 311164928,
+      "full_attention": 352328704,
+      "feedforward": 1056964608,
+      "normalization_and_other": 116736
+    },
+    "parameters_total": 1720574976,
+    "full_attention_layers": 28,
+    "linear_attention_layers": 0,
+    "declared_context_tokens": 40960,
+    "bf16_kv_bytes_per_token": 114688,
+    "bf16_kv_bytes": {
+      "32768": 3758096384,
+      "262144": 30064771072
+    }
+  }
+]
